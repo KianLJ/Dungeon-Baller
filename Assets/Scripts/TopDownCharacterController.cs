@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+// ReSharper disable All
 
 /// <summary>
 /// A class to control the top-down character.
@@ -11,22 +12,22 @@ public class TopDownCharacterController : MonoBehaviour
     #region Framework Variables
 
     //The inputs that we need to retrieve from the input system.
-    private InputAction m_moveAction;
-    private InputAction m_attackAction;
+    private InputAction _mMoveAction;
+    private InputAction _mAttackAction;
 
     //The components that we need to edit to make the player move smoothly.
-    private Animator m_animator;
-    private Rigidbody2D m_rigidbody;
+    private Animator _mAnimator;
+    private Rigidbody2D _mRigidbody;
     
     //The direction that the player is moving in.
-    private Vector2 m_playerDirection;
+    private Vector2 _mPlayerDirection;
    
 
     [Header("Movement parameters")]
     //The speed at which the player moves
-    [SerializeField] private float m_playerSpeed = 200f;
+    [SerializeField] private float mPlayerSpeed = 200f;
     //The maximum speed the player can move
-    [SerializeField] private float m_playerMaxSpeed = 1000f;
+    [SerializeField] private float mPlayerMaxSpeed = 1000f;
 
     #endregion
 
@@ -37,20 +38,12 @@ public class TopDownCharacterController : MonoBehaviour
     private void Awake()
     {
         //bind movement inputs to variables
-        m_moveAction = InputSystem.actions.FindAction("Move");
-        m_attackAction = InputSystem.actions.FindAction("Attack");
+        _mMoveAction = InputSystem.actions.FindAction("Move");
+        _mAttackAction = InputSystem.actions.FindAction("Attack");
         
         //get components from Character game object so that we can use them later.
-        m_animator = GetComponent<Animator>();
-        m_rigidbody = GetComponent<Rigidbody2D>();
-    }
-
-    /// <summary>
-    /// Called after Awake(), and is used to initialize variables e.g. set values on the player
-    /// </summary>
-    void Start()
-    {
-        //not currently used - left here for demonstration purposes.
+        _mAnimator = GetComponent<Animator>();
+        _mRigidbody = GetComponent<Rigidbody2D>();
     }
 
     /// <summary>
@@ -60,10 +53,10 @@ public class TopDownCharacterController : MonoBehaviour
     private void FixedUpdate()
     {
         //clamp the speed to the maximum speed for if the speed has been changed in code.
-        float speed = m_playerSpeed > m_playerMaxSpeed ? m_playerMaxSpeed : m_playerSpeed;
+        float speed = mPlayerSpeed > mPlayerMaxSpeed ? mPlayerMaxSpeed : mPlayerSpeed;
         
         //apply the movement to the character using the clamped speed value.
-        m_rigidbody.linearVelocity = m_playerDirection * (speed * Time.fixedDeltaTime);
+        _mRigidbody.linearVelocity = _mPlayerDirection * (speed * Time.fixedDeltaTime);
     }
     
     /// <summary>
@@ -74,21 +67,21 @@ public class TopDownCharacterController : MonoBehaviour
     void Update()
     {
         // store any movement inputs into m_playerDirection - this will be used in FixedUpdate to move the player.
-        m_playerDirection = m_moveAction.ReadValue<Vector2>();
+        _mPlayerDirection = _mMoveAction.ReadValue<Vector2>();
         
         // ~~ handle animator ~~
         // Update the animator speed to ensure that we revert to idle if the player doesn't move.
-        m_animator.SetFloat("Speed", m_playerDirection.magnitude);
+        _mAnimator.SetFloat("Speed", _mPlayerDirection.magnitude);
         
         // If there is movement, set the directional values to ensure the character is facing the way they are moving.
-        if (m_playerDirection.magnitude > 0)
+        if (_mPlayerDirection.magnitude > 0)
         {
-            m_animator.SetFloat("Horizontal", m_playerDirection.x);
-            m_animator.SetFloat("Vertical", m_playerDirection.y);
+            _mAnimator.SetFloat("Horizontal", _mPlayerDirection.x);
+            _mAnimator.SetFloat("Vertical", _mPlayerDirection.y);
         }
 
         // check if an attack has been triggered.
-        if (m_attackAction.IsPressed())
+        if (_mAttackAction.IsPressed())
         {
             // just log that an attack has been registered for now
             // we will look at how to do this in future sessions.
