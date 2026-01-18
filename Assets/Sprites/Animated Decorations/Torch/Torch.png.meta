@@ -1,0 +1,971 @@
+fileFormatVersion: 2
+guid: 146729155abff2e4d89f865e658e7f77
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 663515848490770624
+    second: dungeon tileset calciumtrice_0
+  - first:
+      213: -1775875221550669181
+    second: dungeon tileset calciumtrice_1
+  - first:
+      213: 3342122638905033223
+    second: dungeon tileset calciumtrice_2
+  - first:
+      213: 7122762035266321520
+    second: dungeon tileset calciumtrice_3
+  - first:
+      213: -1734495584688879523
+    second: dungeon tileset calciumtrice_4
+  - first:
+      213: 839935915363231477
+    second: dungeon tileset calciumtrice_5
+  - first:
+      213: -1246673595385271595
+    second: dungeon tileset calciumtrice_6
+  - first:
+      213: -2865106398981404217
+    second: dungeon tileset calciumtrice_7
+  - first:
+      213: -4808623552077027834
+    second: dungeon tileset calciumtrice_8
+  - first:
+      213: 7836660516543368256
+    second: dungeon tileset calciumtrice_9
+  - first:
+      213: 3281500789498411800
+    second: dungeon tileset calciumtrice_10
+  - first:
+      213: -7668658076896116399
+    second: dungeon tileset calciumtrice_11
+  - first:
+      213: -1799722434188052868
+    second: dungeon tileset calciumtrice_12
+  - first:
+      213: 2038857676039151687
+    second: dungeon tileset calciumtrice_13
+  - first:
+      213: -670969399055716687
+    second: dungeon tileset calciumtrice_14
+  - first:
+      213: -5645682716818842529
+    second: dungeon tileset calciumtrice_15
+  - first:
+      213: 5459479388148624285
+    second: dungeon tileset calciumtrice_16
+  - first:
+      213: -9006568352457404261
+    second: dungeon tileset calciumtrice_17
+  - first:
+      213: 1485828987772834647
+    second: dungeon tileset calciumtrice_18
+  - first:
+      213: 2054468640663783476
+    second: dungeon tileset calciumtrice_19
+  - first:
+      213: 1207186566880236009
+    second: dungeon tileset calciumtrice_20
+  - first:
+      213: 6473173338084711956
+    second: dungeon tileset calciumtrice_21
+  - first:
+      213: -4118215189951334340
+    second: dungeon tileset calciumtrice_22
+  - first:
+      213: -1479546327239399589
+    second: dungeon tileset calciumtrice_23
+  - first:
+      213: 6091774264560398713
+    second: dungeon tileset calciumtrice_24
+  - first:
+      213: 3014437077149712303
+    second: dungeon tileset calciumtrice_25
+  - first:
+      213: 9013196122526398386
+    second: dungeon tileset calciumtrice_26
+  - first:
+      213: -2194841852368455837
+    second: dungeon tileset calciumtrice_27
+  - first:
+      213: -1442902135667932762
+    second: dungeon tileset calciumtrice_28
+  - first:
+      213: -6528622291059698149
+    second: dungeon tileset calciumtrice_29
+  - first:
+      213: -6946239111871579164
+    second: dungeon tileset calciumtrice_30
+  - first:
+      213: -7532120470699948138
+    second: dungeon tileset calciumtrice_31
+  - first:
+      213: -2211187077146919092
+    second: dungeon tileset calciumtrice_32
+  - first:
+      213: -7985438092616454420
+    second: dungeon tileset calciumtrice_33
+  - first:
+      213: -4686213109317006248
+    second: dungeon tileset calciumtrice_34
+  - first:
+      213: -2600364069447131167
+    second: dungeon tileset calciumtrice_35
+  - first:
+      213: 5503469467820469252
+    second: dungeon tileset calciumtrice_36
+  - first:
+      213: 7899446878627064943
+    second: dungeon tileset calciumtrice_37
+  - first:
+      213: 2870117371821169697
+    second: dungeon tileset calciumtrice_38
+  - first:
+      213: -3703448332450827613
+    second: dungeon tileset calciumtrice_39
+  - first:
+      213: 3158109666034402356
+    second: dungeon tileset calciumtrice_40
+  - first:
+      213: -655603575016344418
+    second: dungeon tileset calciumtrice_41
+  - first:
+      213: -9099526334624062265
+    second: dungeon tileset calciumtrice_42
+  - first:
+      213: 1399952318850205974
+    second: dungeon tileset calciumtrice_43
+  - first:
+      213: 7446544972108169522
+    second: dungeon tileset calciumtrice_44
+  - first:
+      213: -7328454129185551308
+    second: dungeon tileset calciumtrice_45
+  - first:
+      213: -3021948162085841939
+    second: dungeon tileset calciumtrice_46
+  - first:
+      213: 5430243553342058355
+    second: dungeon tileset calciumtrice_47
+  - first:
+      213: 1119311658002250686
+    second: dungeon tileset calciumtrice_48
+  - first:
+      213: -4969618944168792115
+    second: dungeon tileset calciumtrice_49
+  - first:
+      213: -4950151668820545145
+    second: dungeon tileset calciumtrice_50
+  - first:
+      213: -6619126908431069325
+    second: dungeon tileset calciumtrice_51
+  - first:
+      213: 6061795447974370507
+    second: dungeon tileset calciumtrice_52
+  - first:
+      213: -1404543664569585841
+    second: dungeon tileset calciumtrice_53
+  - first:
+      213: -7533512144213547314
+    second: dungeon tileset calciumtrice_54
+  - first:
+      213: 5340804730667932366
+    second: dungeon tileset calciumtrice_55
+  - first:
+      213: 5635468396751470282
+    second: dungeon tileset calciumtrice_56
+  - first:
+      213: 7522802356574879449
+    second: dungeon tileset calciumtrice_57
+  - first:
+      213: 1906161132237988265
+    second: dungeon tileset calciumtrice_58
+  - first:
+      213: -5275761235324374780
+    second: dungeon tileset calciumtrice_59
+  - first:
+      213: 7331581078481295507
+    second: dungeon tileset calciumtrice_60
+  - first:
+      213: 8456665981612960510
+    second: dungeon tileset calciumtrice_61
+  - first:
+      213: -3322404070992829996
+    second: dungeon tileset calciumtrice_62
+  - first:
+      213: -854373107774098131
+    second: dungeon tileset calciumtrice_63
+  - first:
+      213: -5187767442630732167
+    second: dungeon tileset calciumtrice_64
+  - first:
+      213: -2739362986047614093
+    second: dungeon tileset calciumtrice_65
+  - first:
+      213: 2588102993540282969
+    second: dungeon tileset calciumtrice_66
+  - first:
+      213: 6462817275712665602
+    second: dungeon tileset calciumtrice_67
+  - first:
+      213: -4698152869876637205
+    second: dungeon tileset calciumtrice_68
+  - first:
+      213: 2696252857127207290
+    second: dungeon tileset calciumtrice_69
+  - first:
+      213: 2768904874035460988
+    second: dungeon tileset calciumtrice_70
+  - first:
+      213: -4690175732579654842
+    second: dungeon tileset calciumtrice_71
+  - first:
+      213: 8820436265358708484
+    second: dungeon tileset calciumtrice_72
+  - first:
+      213: 2586475253919095988
+    second: dungeon tileset calciumtrice_73
+  - first:
+      213: -1650957813574086548
+    second: dungeon tileset calciumtrice_74
+  - first:
+      213: 7741501758851852865
+    second: dungeon tileset calciumtrice_75
+  - first:
+      213: -7353521500017793117
+    second: dungeon tileset calciumtrice_76
+  - first:
+      213: -6470168481089975195
+    second: dungeon tileset calciumtrice_77
+  - first:
+      213: 2223289159393247438
+    second: dungeon tileset calciumtrice_78
+  - first:
+      213: -5786168057274122712
+    second: dungeon tileset calciumtrice_79
+  - first:
+      213: -3028277660715833606
+    second: dungeon tileset calciumtrice_80
+  - first:
+      213: -7104847732536030886
+    second: dungeon tileset calciumtrice_81
+  - first:
+      213: 3904328994674652197
+    second: dungeon tileset calciumtrice_82
+  - first:
+      213: 4270384570570720872
+    second: dungeon tileset calciumtrice_83
+  - first:
+      213: 4255673010559312154
+    second: dungeon tileset calciumtrice_84
+  - first:
+      213: 8495421494871075243
+    second: dungeon tileset calciumtrice_85
+  - first:
+      213: -6206590480358462843
+    second: dungeon tileset calciumtrice_86
+  - first:
+      213: 245381674680166824
+    second: dungeon tileset calciumtrice_87
+  - first:
+      213: 8388113947992394149
+    second: dungeon tileset calciumtrice_88
+  - first:
+      213: -4079054080022583476
+    second: dungeon tileset calciumtrice_89
+  - first:
+      213: -6709018725888758698
+    second: dungeon tileset calciumtrice_90
+  - first:
+      213: -21271521343386133
+    second: dungeon tileset calciumtrice_91
+  - first:
+      213: 1544917742732733180
+    second: dungeon tileset calciumtrice_92
+  - first:
+      213: -7095927020005536207
+    second: dungeon tileset calciumtrice_93
+  - first:
+      213: -8404002052448872195
+    second: dungeon tileset calciumtrice_94
+  - first:
+      213: -8533716300907872178
+    second: dungeon tileset calciumtrice_95
+  - first:
+      213: -3174607819345666642
+    second: dungeon tileset calciumtrice_96
+  - first:
+      213: -5194825133938443660
+    second: dungeon tileset calciumtrice_97
+  - first:
+      213: 1564767149520675831
+    second: dungeon tileset calciumtrice_98
+  - first:
+      213: 5395023364546416800
+    second: dungeon tileset calciumtrice_99
+  - first:
+      213: 6111627819862880672
+    second: dungeon tileset calciumtrice_100
+  - first:
+      213: 8654984096107087958
+    second: dungeon tileset calciumtrice_101
+  - first:
+      213: 6370476068631550186
+    second: dungeon tileset calciumtrice_102
+  - first:
+      213: -679583959413084338
+    second: dungeon tileset calciumtrice_103
+  - first:
+      213: -2852118403657012676
+    second: dungeon tileset calciumtrice_104
+  - first:
+      213: 3848039771160661154
+    second: dungeon tileset calciumtrice_105
+  - first:
+      213: -7718989596062780420
+    second: dungeon tileset calciumtrice_106
+  - first:
+      213: 1973532410274557259
+    second: dungeon tileset calciumtrice_107
+  - first:
+      213: -6154248766311458471
+    second: dungeon tileset calciumtrice_108
+  - first:
+      213: 6265775683632318621
+    second: dungeon tileset calciumtrice_109
+  - first:
+      213: -1462048393128499715
+    second: dungeon tileset calciumtrice_110
+  - first:
+      213: 4173175919760249153
+    second: dungeon tileset calciumtrice_111
+  - first:
+      213: -4419223517669845297
+    second: dungeon tileset calciumtrice_112
+  - first:
+      213: 9052453035055823228
+    second: dungeon tileset calciumtrice_113
+  - first:
+      213: -5551019241917262143
+    second: dungeon tileset calciumtrice_114
+  - first:
+      213: -7666234128275040886
+    second: dungeon tileset calciumtrice_115
+  - first:
+      213: -9039363077220983141
+    second: dungeon tileset calciumtrice_116
+  - first:
+      213: -862129997877978288
+    second: dungeon tileset calciumtrice_117
+  - first:
+      213: 2774298611704027972
+    second: dungeon tileset calciumtrice_118
+  - first:
+      213: 6165557691733699823
+    second: dungeon tileset calciumtrice_119
+  - first:
+      213: 7113669762754789833
+    second: dungeon tileset calciumtrice_120
+  - first:
+      213: 4342568316942871320
+    second: dungeon tileset calciumtrice_121
+  - first:
+      213: -8084209372757094651
+    second: dungeon tileset calciumtrice_122
+  - first:
+      213: -5944783228428367806
+    second: dungeon tileset calciumtrice_123
+  - first:
+      213: -7046843227025251059
+    second: dungeon tileset calciumtrice_124
+  - first:
+      213: -8645951253653918916
+    second: dungeon tileset calciumtrice_125
+  - first:
+      213: 9117067750673626367
+    second: dungeon tileset calciumtrice_126
+  - first:
+      213: -4946252286046038705
+    second: dungeon tileset calciumtrice_127
+  - first:
+      213: 6546384426373763433
+    second: dungeon tileset calciumtrice_128
+  - first:
+      213: -8683213207514778883
+    second: dungeon tileset calciumtrice_129
+  - first:
+      213: 9090327017733530733
+    second: dungeon tileset calciumtrice_130
+  - first:
+      213: 2152108334848854605
+    second: dungeon tileset calciumtrice_131
+  - first:
+      213: 8233245289822866021
+    second: dungeon tileset calciumtrice_132
+  - first:
+      213: 1929423869680997826
+    second: dungeon tileset calciumtrice_133
+  - first:
+      213: 7534875828337747596
+    second: dungeon tileset calciumtrice_134
+  - first:
+      213: 6136316046512210141
+    second: dungeon tileset calciumtrice_135
+  - first:
+      213: 5254229690994319824
+    second: dungeon tileset calciumtrice_136
+  - first:
+      213: 3159361175104583802
+    second: dungeon tileset calciumtrice_137
+  - first:
+      213: 5788157418278113118
+    second: dungeon tileset calciumtrice_138
+  - first:
+      213: -8112945169660699638
+    second: dungeon tileset calciumtrice_139
+  - first:
+      213: -3858189625742299354
+    second: dungeon tileset calciumtrice_140
+  - first:
+      213: 3176153175967457831
+    second: dungeon tileset calciumtrice_141
+  - first:
+      213: 1417880076991995685
+    second: dungeon tileset calciumtrice_142
+  - first:
+      213: 3793119852099601365
+    second: dungeon tileset calciumtrice_143
+  - first:
+      213: 6856894929701617502
+    second: dungeon tileset calciumtrice_144
+  - first:
+      213: -2022615002299387845
+    second: dungeon tileset calciumtrice_145
+  - first:
+      213: 1197488073502306283
+    second: dungeon tileset calciumtrice_146
+  - first:
+      213: 1161606144558901437
+    second: dungeon tileset calciumtrice_147
+  - first:
+      213: 6207751671184844816
+    second: dungeon tileset calciumtrice_148
+  - first:
+      213: -6595354233778465013
+    second: dungeon tileset calciumtrice_149
+  - first:
+      213: -8981808455589018870
+    second: dungeon tileset calciumtrice_150
+  - first:
+      213: 5838991218057414392
+    second: dungeon tileset calciumtrice_151
+  - first:
+      213: -8578547967106271303
+    second: dungeon tileset calciumtrice_152
+  - first:
+      213: 7273962706826455815
+    second: dungeon tileset calciumtrice_153
+  - first:
+      213: 1440504589165189470
+    second: dungeon tileset calciumtrice_154
+  - first:
+      213: 4111553338534475521
+    second: dungeon tileset calciumtrice_155
+  - first:
+      213: -2010218360891725535
+    second: dungeon tileset calciumtrice_156
+  - first:
+      213: 5157184114786149413
+    second: dungeon tileset calciumtrice_157
+  - first:
+      213: 4426873486978866213
+    second: dungeon tileset calciumtrice_158
+  - first:
+      213: 5071806509059173099
+    second: dungeon tileset calciumtrice_159
+  - first:
+      213: 2559290035093613470
+    second: dungeon tileset calciumtrice_160
+  - first:
+      213: -5515719717881039867
+    second: dungeon tileset calciumtrice_161
+  - first:
+      213: -6278967347104277923
+    second: dungeon tileset calciumtrice_162
+  - first:
+      213: 1187530925345798951
+    second: dungeon tileset calciumtrice_163
+  - first:
+      213: -5291773842400166843
+    second: dungeon tileset calciumtrice_164
+  - first:
+      213: 6232497008537821343
+    second: dungeon tileset calciumtrice_165
+  - first:
+      213: 1049813838322835977
+    second: dungeon tileset calciumtrice_166
+  - first:
+      213: 2060598999859476907
+    second: dungeon tileset calciumtrice_167
+  - first:
+      213: 6131434866184194229
+    second: dungeon tileset calciumtrice_168
+  - first:
+      213: 1657840562652454357
+    second: dungeon tileset calciumtrice_169
+  - first:
+      213: -8485627922445486445
+    second: dungeon tileset calciumtrice_170
+  - first:
+      213: 6321805411131546201
+    second: dungeon tileset calciumtrice_171
+  - first:
+      213: -1943557899043261580
+    second: dungeon tileset calciumtrice_172
+  - first:
+      213: -6938329690360186452
+    second: dungeon tileset calciumtrice_173
+  - first:
+      213: -5533959333483701982
+    second: dungeon tileset calciumtrice_174
+  - first:
+      213: 6863440429882352161
+    second: dungeon tileset calciumtrice_175
+  - first:
+      213: -4273294320678630512
+    second: dungeon tileset calciumtrice_176
+  - first:
+      213: 8840232053195152927
+    second: dungeon tileset calciumtrice_177
+  - first:
+      213: 8479353054863562140
+    second: dungeon tileset calciumtrice_178
+  - first:
+      213: 2349599737449818483
+    second: dungeon tileset calciumtrice_179
+  - first:
+      213: 179141905752256128
+    second: dungeon tileset calciumtrice_180
+  - first:
+      213: -5990553137032964761
+    second: dungeon tileset calciumtrice_181
+  - first:
+      213: 6625293661940771498
+    second: dungeon tileset calciumtrice_182
+  - first:
+      213: 2395770939581662129
+    second: dungeon tileset calciumtrice_183
+  - first:
+      213: -3234673317979904285
+    second: dungeon tileset calciumtrice_184
+  - first:
+      213: 3306440953557100576
+    second: dungeon tileset calciumtrice_185
+  - first:
+      213: 8539303726083022130
+    second: dungeon tileset calciumtrice_186
+  - first:
+      213: -5823718048893099327
+    second: dungeon tileset calciumtrice_187
+  - first:
+      213: -7237384017814239748
+    second: dungeon tileset calciumtrice_188
+  - first:
+      213: -837733885289285127
+    second: dungeon tileset calciumtrice_189
+  - first:
+      213: -4247483606391917438
+    second: dungeon tileset calciumtrice_190
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Torch_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 236
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8ca0d61d241bcf43ac6698c05b9c028
+      internalID: 1229696662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torch_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 236
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760c81350627cc642b42e807de149ee0
+      internalID: -744006620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torch_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 236
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d10cdcae9d4eeb4eb5cdf34f4d7ac98
+      internalID: 2103329376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torch_3
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 236
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2598d817a8b4654bacbb1f59903c52d
+      internalID: 990721659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 32d7663a0a5381f478e8b0a99e2ef43b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Torch_0: 1229696662
+      Torch_1: -744006620
+      Torch_10: 646347289
+      Torch_100: -706614917
+      Torch_101: -1419293111
+      Torch_102: -983306517
+      Torch_103: -623467719
+      Torch_104: -628121231
+      Torch_105: -432298611
+      Torch_106: -571322883
+      Torch_107: 1985114673
+      Torch_108: -1624351539
+      Torch_109: -932120027
+      Torch_11: -669798263
+      Torch_110: 1548233312
+      Torch_111: -1947403832
+      Torch_112: 285219998
+      Torch_113: -1952155116
+      Torch_114: -340951326
+      Torch_115: -480726170
+      Torch_116: 1579660343
+      Torch_117: -2130904966
+      Torch_118: -921357681
+      Torch_119: -674526576
+      Torch_12: 1772327928
+      Torch_120: -123969035
+      Torch_121: -498942085
+      Torch_122: 2118889912
+      Torch_123: 282509507
+      Torch_124: -1028683306
+      Torch_125: 1869099343
+      Torch_126: -1488452525
+      Torch_127: -1702506134
+      Torch_128: -150518893
+      Torch_129: -413017268
+      Torch_13: -1964175389
+      Torch_130: -879228862
+      Torch_131: -1478662512
+      Torch_132: 1309644534
+      Torch_133: 81759437
+      Torch_134: -525188469
+      Torch_135: -470816178
+      Torch_136: 1245004690
+      Torch_137: 1709125085
+      Torch_138: 275156168
+      Torch_139: 444874429
+      Torch_14: -1498030879
+      Torch_140: -632963705
+      Torch_141: 1937373686
+      Torch_142: 1711102634
+      Torch_143: -396435894
+      Torch_144: 1655809212
+      Torch_145: 1154909199
+      Torch_146: 876106667
+      Torch_147: -1851741110
+      Torch_148: -1756674542
+      Torch_149: 1026243290
+      Torch_15: 163430996
+      Torch_150: 1646439587
+      Torch_151: -909806989
+      Torch_152: -1736184943
+      Torch_153: 33339964
+      Torch_154: -688075869
+      Torch_155: 252831658
+      Torch_156: 1774134146
+      Torch_157: -1348503925
+      Torch_158: 2115688066
+      Torch_159: -75086392
+      Torch_16: -1357399850
+      Torch_160: -1674721881
+      Torch_161: 751537947
+      Torch_162: 2015178654
+      Torch_163: -483241474
+      Torch_164: 416783088
+      Torch_165: 257111900
+      Torch_166: -335862067
+      Torch_167: -2089278205
+      Torch_168: -1465939838
+      Torch_169: -1092415747
+      Torch_17: 289808318
+      Torch_170: -1790647949
+      Torch_171: 2076508065
+      Torch_172: 746701070
+      Torch_173: -834906462
+      Torch_174: 1969902396
+      Torch_175: -1376176078
+      Torch_176: -2123629850
+      Torch_177: -1761034538
+      Torch_178: -1166390742
+      Torch_179: -2101245135
+      Torch_18: -1787934393
+      Torch_180: -755938875
+      Torch_181: -1623451400
+      Torch_182: 304059198
+      Torch_183: 585367659
+      Torch_184: 1532958606
+      Torch_185: 845549709
+      Torch_186: -649926295
+      Torch_187: 751526967
+      Torch_188: 1664357795
+      Torch_189: 1450225962
+      Torch_19: -1417538145
+      Torch_190: 2026760011
+      Torch_2: 2103329376
+      Torch_20: -919450955
+      Torch_21: -1909841570
+      Torch_22: -2144221548
+      Torch_23: 1916302229
+      Torch_24: -1384835961
+      Torch_25: 750628697
+      Torch_26: -524737130
+      Torch_27: 278413626
+      Torch_28: 59145018
+      Torch_29: -1380891794
+      Torch_3: 990721659
+      Torch_30: -1895658889
+      Torch_31: -1806796547
+      Torch_32: 814078754
+      Torch_33: -1385133178
+      Torch_34: 776554041
+      Torch_35: -613114103
+      Torch_36: -892675095
+      Torch_37: -1314598471
+      Torch_38: 1965274466
+      Torch_39: -2112183504
+      Torch_4: 1440006927
+      Torch_40: 755015528
+      Torch_41: 982764371
+      Torch_42: -1694807715
+      Torch_43: 507909987
+      Torch_44: 1950460582
+      Torch_45: 1570164228
+      Torch_46: 556623617
+      Torch_47: 1456093030
+      Torch_48: -905350891
+      Torch_49: 233381536
+      Torch_5: -1743691747
+      Torch_50: 2015208575
+      Torch_51: -1369672434
+      Torch_52: 120033402
+      Torch_53: 1261480509
+      Torch_54: -1511090960
+      Torch_55: 437225280
+      Torch_56: -1769438208
+      Torch_57: -2011374028
+      Torch_58: 196987940
+      Torch_59: 71876073
+      Torch_6: 184020298
+      Torch_60: -512402123
+      Torch_61: 635417470
+      Torch_62: 488175889
+      Torch_63: -941716535
+      Torch_64: -919320868
+      Torch_65: -1820885843
+      Torch_66: -1134644333
+      Torch_67: 948616082
+      Torch_68: 1787502742
+      Torch_69: 1297657109
+      Torch_7: 1934063755
+      Torch_70: 22621088
+      Torch_71: -110884524
+      Torch_72: 757165272
+      Torch_73: 1671075438
+      Torch_74: -333269766
+      Torch_75: 375966977
+      Torch_76: 1580869784
+      Torch_77: 476440183
+      Torch_78: -1055341938
+      Torch_79: -1262362200
+      Torch_8: -711655964
+      Torch_80: -1632416077
+      Torch_81: 584506418
+      Torch_82: 778354365
+      Torch_83: 1202314143
+      Torch_84: -1764944451
+      Torch_85: -204709952
+      Torch_86: -929514890
+      Torch_87: 391410511
+      Torch_88: -2027896834
+      Torch_89: 1446832513
+      Torch_9: -922563954
+      Torch_90: 707350389
+      Torch_91: 1686265718
+      Torch_92: -858416638
+      Torch_93: -614148294
+      Torch_94: -110642322
+      Torch_95: 1058510530
+      Torch_96: -1470555550
+      Torch_97: 579223769
+      Torch_98: 318372948
+      Torch_99: -1521431932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

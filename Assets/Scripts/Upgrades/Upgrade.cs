@@ -1,0 +1,10 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "Upgrade", menuName = "Upgrades/Upgrade")]
+public class Upgrade : ScriptableObject
+{
+    public string upgradeName;
+    public string upgradeDescription;
+    public int ID;
+    
+}
