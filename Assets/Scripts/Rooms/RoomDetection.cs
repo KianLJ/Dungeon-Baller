@@ -8,6 +8,7 @@ public class RoomDetection : MonoBehaviour
 
     private void Awake()
     {
+        //Initialising some variables
         _camera = FindFirstObjectByType<Camera>();
         roomSwitch = _camera.GetComponent<RoomSwitch>();
         enemySpawner = this.GetComponent<EnemySpawner>();
@@ -15,6 +16,7 @@ public class RoomDetection : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
+        //If the player is found, begin spawning
         if (other.CompareTag("Player"))
         {
             //roomSwitch.targetPosition = transform.position;
@@ -24,6 +26,7 @@ public class RoomDetection : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D other)
     {
+        //Stop spawning if the player somehow exits the room (Not using anymore)
         if (other.CompareTag("Player"))
         {
             enemySpawner.playerInRoom = false;

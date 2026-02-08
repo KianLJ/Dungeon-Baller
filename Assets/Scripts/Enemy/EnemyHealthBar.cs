@@ -8,6 +8,7 @@ public class EnemyHealthBar : MonoBehaviour
 
     public void UpdateEnemyHealthBar(float enemyHealth, float enemyMaxHealth)
     {
+        //Set the health bar fill percentage compared to the max health
         healthBar.fillAmount = enemyHealth / enemyMaxHealth;
     }
 }

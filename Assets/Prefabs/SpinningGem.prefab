@@ -124,7 +124,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa654ad8ef4bf1f4ca7a162c24875e1d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  experienceAmount: 25
+  experienceAmount: 10
   experiencePickup: {fileID: 8300000, guid: 84bba3652b5b8404daf3ed0b1691d38e, type: 3}
 --- !u!58 &3595734275361101448
 CircleCollider2D:

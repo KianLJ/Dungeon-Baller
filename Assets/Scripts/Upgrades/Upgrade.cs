@@ -5,6 +5,7 @@ public class Upgrade : ScriptableObject
 {
     public string upgradeName;
     public string upgradeDescription;
+    public Sprite upgradeIcon;
     public int ID;
     
 }

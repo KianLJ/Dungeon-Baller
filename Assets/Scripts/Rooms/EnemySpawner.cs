@@ -4,24 +4,38 @@ using Random = UnityEngine.Random;
 
 public class EnemySpawner : MonoBehaviour
 {
-    public GameObject enemy;
-    
+    [Header("Room Info")]
     public bool playerInRoom = false;
-    public float timer = 0f;
-    
-    [SerializeField] private float spawnRate = 5f;
+    public float timer;
+    //The rate at which enemies will appear
+    public float spawnRate = 5f;
+    //The amount of enemies to spawn each rate tick
+    public int spawnAmount = 1;
+    //How many enemies are currently alive in the game
+    public int activeEnemeies;
+    //The max amount of enemies possible in the game
+    public int maxEnemies;
+    [Header("Other")]    
+    public GameObject enemy;
     [SerializeField] private BoxCollider2D spawnBox;
     [SerializeField] private bool canSpawn = true;
     
+    private void OnEnable()
+    {
+        //Pairing the function with the signal from the enemies
+        TopDownEnemy.OnDeath += EnemyDeath;
+    }
     private void Update()
     {
+        //If the player is detected, start spawning enemies
         if (playerInRoom && canSpawn)
         {
             timer += Time.deltaTime;
             Spawn(timer);   
         }
     }
-
+    
+    //A custom function for finding a random point within the box collider
     private Vector2 GetRandomSpawnPoint(Collider2D collider)
     {
         var point = new Vector2(
@@ -31,13 +45,24 @@ public class EnemySpawner : MonoBehaviour
 
         return point;
     }
-
+    
+    //Instantiates the desired number of enemies at random points
     public void Spawn(float timer)
     {
-        if (timer > spawnRate)
+        if (timer > spawnRate && activeEnemeies < maxEnemies)
         {
-            Instantiate(enemy, GetRandomSpawnPoint(spawnBox), Quaternion.identity);
-            this.timer = 0f;
+            for (int i = 0; i < spawnAmount; i++)
+            {
+                Instantiate(enemy, GetRandomSpawnPoint(spawnBox), Quaternion.identity);
+                //Lets the wave manager know how many enemes are in the game
+                activeEnemeies += 1;
+            }
+            this.timer = 0f;  
         }
+    }
+
+    public void EnemyDeath()
+    {
+        activeEnemeies -= 1;
     }
 }

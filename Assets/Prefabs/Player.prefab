@@ -85,8 +85,8 @@ GameObject:
   m_Component:
   - component: {fileID: 63501359873013347}
   - component: {fileID: 7394529938901417523}
-  - component: {fileID: 8470735886294602524}
   - component: {fileID: 4434113349207872613}
+  - component: {fileID: 8470735886294602524}
   - component: {fileID: -7074339800742188522}
   - component: {fileID: 3673016787057887492}
   - component: {fileID: 6541667178171737571}
@@ -169,6 +169,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &4434113349207872613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996075573386595158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de878e3bbdd01d4469749acb26263d7d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  playerMaxHealth: 100
+  playerHealth: 100
+  damageable: 1
+  ballBounciness: 1
+  ballFriction: 3
+  ballPower: 500
+  ballDamage: 1
+  attackTimer: 0
+  attackCooldown: 2
+  launching: 0
+  launches: 1
+  maxLaunches: 2
+  hitSound: {fileID: 8300000, guid: 320e4ebd587fb3542b1ed3ae8f26992d, type: 3}
+  levelUpSound: {fileID: 8300000, guid: ff8e8eaa10f70544cb75fbe08abeed2b, type: 3}
+  launchSound: {fileID: 8300000, guid: d5a87ec70dbb2f24ea42a1a14e9f2f60, type: 3}
+  takeDamageSound: {fileID: 8300000, guid: 6704b1b09fb0c124cbb231715631bb7a, type: 3}
+  hitParticles: {fileID: 6943659628333324395, guid: fd3f543d8f95286428b48046c5184842, type: 3}
+  enemyHitParticles: {fileID: 6943659628333324395, guid: b601aeb7f8bcb1a4da0afe12064560e6, type: 3}
+  aimLine: {fileID: 8765209418163868971}
 --- !u!114 &8470735886294602524
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -182,33 +213,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   healthBar: {fileID: 9067613512990189070}
---- !u!114 &4434113349207872613
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 996075573386595158}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: de878e3bbdd01d4469749acb26263d7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ballBounciness: 1
-  ballFriction: 3
-  ballPower: 1000
-  ballDamage: 1
-  launching: 0
-  launches: 1
-  maxLaunches: 1
-  playerMaxHealth: 100
-  playerHealth: 100
-  hitSound: {fileID: 8300000, guid: 320e4ebd587fb3542b1ed3ae8f26992d, type: 3}
-  levelUpSound: {fileID: 8300000, guid: ff8e8eaa10f70544cb75fbe08abeed2b, type: 3}
-  hitParticles: {fileID: 6943659628333324395, guid: fd3f543d8f95286428b48046c5184842, type: 3}
-  enemyHitParticles: {fileID: 6943659628333324395, guid: b601aeb7f8bcb1a4da0afe12064560e6, type: 3}
-  aimLine: {fileID: 8765209418163868971}
-  damageFlash: {fileID: 0}
 --- !u!82 &-7074339800742188522
 AudioSource:
   m_ObjectHideFlags: 0

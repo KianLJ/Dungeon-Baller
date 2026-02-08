@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class RoomSwitch : MonoBehaviour
 {
+    //Not using anymore
     public Vector3 targetPosition;
     private Vector3 _cameraPosition;
 

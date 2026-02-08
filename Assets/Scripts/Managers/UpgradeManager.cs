@@ -5,29 +5,30 @@ using UnityEngine.UI;
 public class UpgradeManager : MonoBehaviour
 {
     [SerializeField] private GameObject canvas;
-    
-    [SerializeField] private Button upgrade1;
-    [SerializeField] private Button upgrade2;
-    [SerializeField] private Button upgrade3;
-    
+    [Header("Upgrades")]
     [SerializeField] private Upgrade selectedUpgrade1;
     [SerializeField] private Upgrade selectedUpgrade2;
     [SerializeField] private Upgrade selectedUpgrade3;
 
     private void Awake()
     {
+        //Hide the upgrade menu at the beginning of the game
         canvas.SetActive(false);
     }
 
     public void RevealUpgrades()
     {
+        //Reveal the upgrades
         canvas.SetActive(true);
-        Time.timeScale = 0.01f;
+        //Pause the game
+        Time.timeScale = 0f;
     }
 
     public void ChooseUpgrade()
     {
+        //Once upgrade is chosen, hide the menu
         canvas.SetActive(false);
+        //Resume the game
         Time.timeScale = 1;
 
     }

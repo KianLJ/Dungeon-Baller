@@ -9,6 +9,7 @@ public class PlayerHealthBar : MonoBehaviour
 
     public void UpdateHealthBar(float playerHealth, float playerMaxHealth)
     {
+        //Update the healthbar percentage based on the max health
         healthBar.fillAmount = playerHealth / playerMaxHealth;
     }
 }
