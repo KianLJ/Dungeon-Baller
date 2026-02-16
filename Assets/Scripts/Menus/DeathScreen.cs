@@ -1,7 +1,5 @@
-using System;
 using TMPro;
 using UnityEngine;
-using UnityEngine.InputSystem.iOS;
 using UnityEngine.SceneManagement;
 
 public class DeathScreen : MonoBehaviour
@@ -16,7 +14,7 @@ public class DeathScreen : MonoBehaviour
 
     public void SurvivedUpdate()
     {
-        survivedText.text = "You Survived For " + waveManager.minutes + " Minute(s) " + waveManager.seconds + " Seconds.";
+        survivedText.text = "You Survived For " + waveManager.minutes + " Minutes " + (waveManager.seconds - (waveManager.minutes * 60)) + " Seconds.";
     }
 
     public void MainMenu()

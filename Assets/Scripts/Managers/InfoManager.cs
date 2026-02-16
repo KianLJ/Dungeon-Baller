@@ -16,9 +16,9 @@ public class InfoManager : MonoBehaviour
     private float _playerHealth;
     private void Update()
     {
-        //Make sure each on screen piece of info matches
+        //Make sure each on-screen piece of info matches
         _playerHealth = player.playerHealth;
-        healthText.text = _playerHealth.ToString();
+        healthText.text = _playerHealth.ToString() + "/" + player.playerMaxHealth.ToString();
         timerText.text = waveManager.timeString;
         waveText.text = "Wave " + waveManager.wave.ToString();
         levelText.text = "Level " + experienceManager.playerLevel.ToString();

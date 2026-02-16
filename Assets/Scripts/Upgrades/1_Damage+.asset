@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: 1_Damage+
   m_EditorClassIdentifier: 
   upgradeName: Damage+
-  upgradeDescription: Ball Damage +1
+  upgradeDescription: Hurt 'em Good!
+  upgradeIcon: {fileID: 1157457456, guid: 2c924509f3a10b446aa1be6659ef6cab, type: 3}
   ID: 1
+  upgradeWeight: 1000

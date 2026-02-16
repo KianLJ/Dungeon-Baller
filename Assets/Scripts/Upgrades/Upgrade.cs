@@ -7,5 +7,6 @@ public class Upgrade : ScriptableObject
     public string upgradeDescription;
     public Sprite upgradeIcon;
     public int ID;
-    
+    public int upgradeWeight;
+
 }

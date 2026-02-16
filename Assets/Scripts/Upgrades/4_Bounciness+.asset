@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: 4_Bounciness+
   m_EditorClassIdentifier: 
   upgradeName: Bounciness+
-  upgradeDescription: Bounciness Increase
+  upgradeDescription: Bounce More!
+  upgradeIcon: {fileID: -128630894, guid: 2c924509f3a10b446aa1be6659ef6cab, type: 3}
   ID: 4
+  upgradeWeight: 500

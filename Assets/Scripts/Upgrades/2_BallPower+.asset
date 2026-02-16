@@ -13,5 +13,7 @@ MonoBehaviour:
   m_Name: 2_BallPower+
   m_EditorClassIdentifier: 
   upgradeName: Ball Power+
-  upgradeDescription: Ball Power +100
+  upgradeDescription: LauncH FurtHer!
+  upgradeIcon: {fileID: -1003365049, guid: 2c924509f3a10b446aa1be6659ef6cab, type: 3}
   ID: 2
+  upgradeWeight: 100

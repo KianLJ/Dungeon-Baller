@@ -1,7 +1,6 @@
 using System;
 using System.Collections;
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 public class WaveManager : MonoBehaviour
 {
@@ -13,6 +12,7 @@ public class WaveManager : MonoBehaviour
     public float minutes;
     public float seconds;
     [SerializeField] private EnemySpawner enemySpawner;
+    [SerializeField] private GameObject miniBoss;
     
     private void Start()
     {
@@ -36,9 +36,15 @@ public class WaveManager : MonoBehaviour
     {
         //Once a minute has passed, make the game harder
         wave += 1;
-        enemySpawner.maxEnemies = Mathf.FloorToInt(enemySpawner.maxEnemies * 1.35f);
-        enemySpawner.spawnAmount = Mathf.CeilToInt(enemySpawner.spawnAmount * 1.5f);
+        enemySpawner.maxEnemies = Mathf.FloorToInt(enemySpawner.maxEnemies * 1.2f);
+        enemySpawner.spawnAmount = Mathf.CeilToInt(enemySpawner.spawnAmount * 1.25f);
         enemySpawner.spawnRate *= 0.9f;
+        enemySpawner.SpawnHealthItem();
+
+        if (wave % 6 == 0)
+        {
+            Instantiate(miniBoss, Vector2.zero, Quaternion.identity);
+        }
     }
 
     private IEnumerator WaveTimer()

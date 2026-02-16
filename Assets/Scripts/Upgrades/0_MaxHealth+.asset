@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1146cf5fd78434a469e81fe7f31946f4, type: 3}
   m_Name: 0_MaxHealth+
   m_EditorClassIdentifier: 
-  upgradeName: Health+
-  upgradeDescription: Max Health +10
+  upgradeName: HealtH+
+  upgradeDescription: Get Hit More!
+  upgradeIcon: {fileID: 790726002, guid: 2c924509f3a10b446aa1be6659ef6cab, type: 3}
   ID: 0
+  upgradeWeight: 800

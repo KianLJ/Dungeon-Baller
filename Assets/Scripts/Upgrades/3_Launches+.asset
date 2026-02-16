@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1146cf5fd78434a469e81fe7f31946f4, type: 3}
   m_Name: 3_Launches+
   m_EditorClassIdentifier: 
-  upgradeName: Launches+
-  upgradeDescription: Max Launches +1
+  upgradeName: LauncHes+
+  upgradeDescription: LauncH More!
+  upgradeIcon: {fileID: 652331555, guid: 2c924509f3a10b446aa1be6659ef6cab, type: 3}
   ID: 3
+  upgradeWeight: 2000

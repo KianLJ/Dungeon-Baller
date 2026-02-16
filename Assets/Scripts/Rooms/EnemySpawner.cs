@@ -17,6 +17,10 @@ public class EnemySpawner : MonoBehaviour
     public int maxEnemies;
     [Header("Other")]    
     public GameObject enemy;
+
+    [SerializeField] private EnemyRoller enemyRoller;
+
+    [SerializeField] private GameObject healthItem;
     [SerializeField] private BoxCollider2D spawnBox;
     [SerializeField] private bool canSpawn = true;
     
@@ -49,16 +53,26 @@ public class EnemySpawner : MonoBehaviour
     //Instantiates the desired number of enemies at random points
     public void Spawn(float timer)
     {
-        if (timer > spawnRate && activeEnemeies < maxEnemies)
+        if (timer > spawnRate)
         {
             for (int i = 0; i < spawnAmount; i++)
             {
-                Instantiate(enemy, GetRandomSpawnPoint(spawnBox), Quaternion.identity);
-                //Lets the wave manager know how many enemes are in the game
-                activeEnemeies += 1;
+                
+                if (activeEnemeies < maxEnemies)
+                {
+                    //Instantiate the rolled enemy
+                    Instantiate(enemyRoller.RollEnemy(), GetRandomSpawnPoint(spawnBox), Quaternion.identity);
+                    //Lets the wave manager know how many enemies are in the game
+                    activeEnemeies += 1;
+                }
             }
             this.timer = 0f;  
         }
+    }
+
+    public void SpawnHealthItem()
+    {
+        Instantiate(healthItem, GetRandomSpawnPoint(spawnBox), Quaternion.identity);
     }
 
     public void EnemyDeath()

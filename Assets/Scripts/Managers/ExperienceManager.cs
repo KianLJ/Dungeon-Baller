@@ -19,12 +19,13 @@ public class ExperienceManager : MonoBehaviour
     private void Awake()
     {
         targetExpToLvlUp = baseExpToLvlUp * expMultiplier;
+        ExperiencePickup.OnExperiencePickup += GainExperience;
     }
-
-    private void OnEnable()
+    
+    private void OnDisable()
     {
         //Connect to the delegate
-        ExperiencePickup.OnExperiencePickup += GainExperience;
+        ExperiencePickup.OnExperiencePickup -= GainExperience;
     }
 
     public void GainExperience(float expToGain)
@@ -50,6 +51,7 @@ public class ExperienceManager : MonoBehaviour
         targetExpToLvlUp = Mathf.RoundToInt(targetExpToLvlUp * expMultiplier);
         //Update the slider to match
         slider.value = experience / targetExpToLvlUp;
+        
         //Activate the upgrade screen
         upgradeManager.RevealUpgrades();
     }
